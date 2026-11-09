@@ -1,0 +1,2498 @@
+{
+  "cache_time": 7200,
+  "api_site": {
+    "aqyzy": {
+      "name": "🎬爱奇艺",
+      "api": "https://iqiyizyapi.com/api.php/provide/vod",
+      "detail": "https://iqiyizyapi.com"
+    },
+    "caijidb": {
+      "name": "🎬豆瓣资源",
+      "api": "https://caiji.dbzy5.com/api.php/provide/vod",
+      "detail": "dbzy.tv"
+    },
+    "tyyszyapi": {
+      "name": "🎬天涯影视",
+      "api": "https://tyyszy.com/api.php/provide/vod",
+      "detail": "https://tyyszy.com"
+    },
+    "ckzy.me": {
+      "name": "🎬CK资源",
+      "api": "https://ckzy.me/api.php/provide/vod",
+      "detail": "https://ckzy.me"
+    },
+    "maotaizy": {
+      "name": "🎬茅台资源",
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+      "detail": "https://mtzy.me"
+    },
+    "wolong": {
+      "name": "🎬卧龙资源",
+      "api": "https://wolongzyw.com/api.php/provide/vod",
+      "detail": "https://wolongzyw.com"
+    },
+    "ikun": {
+      "name": "🎬iKun资源",
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
+      "detail": "https://ikunzy.com"
+    },
+    "lzi": {
+      "name": "🎬量子影视",
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "detail": "https://lzizy.net"
+    },
+    "dyttzy": {
+      "name": "🎬电影天堂",
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "detail": "http://caiji.dyttzyapi.com"
+    },
+    "1080y": {
+      "name": "🎬优质资源",
+      "api": "https://api.yzzy-api.com/inc/apijson.php",
+      "detail": "https://1080zyk4.com"
+    },
+    "myzy": {
+      "name": "🎬猫眼资源",
+      "api": "https://api.maoyanapi.top/api.php/provide/vod",
+      "detail": "https://www.maoyanzy.com"
+    },
+    "lzcaiji": {
+      "name": "🎬量子资源",
+      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+      "detail": "https://cj.lzcaiji.com"
+    },
+    "ruyi": {
+      "name": "🎬如意资源",
+      "api": "https://jjpz.hafrey.dpdns.org/?url=https://cj.rycjapi.com/api.php/provide/vod",
+      "detail": "https://www.ryzyw.com"
+    },
+    "zy360": {
+      "name": "🎬360资源",
+      "api": "https://360zy.com/api.php/provide/vod",
+      "detail": "https://360zy.com"
+    },
+    "collectwolongzy": {
+      "name": "🎬卧龙资源1",
+      "api": "https://collect.wolongzyw.com/api.php/provide/vod",
+      "detail": "https://collect.wolongzyw.com"
+    },
+    "jisu": {
+      "name": "🎬极速资源",
+      "api": "https://jszyapi.com/api.php/provide/vod",
+      "detail": "https://jszyapi.com"
+    },
+    "mdzy": {
+      "name": "🎬魔都资源",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod",
+      "detail": "https://www.moduzy.net"
+    },
+    "mozhuazy": {
+      "name": "🎬魔爪资源",
+      "api": "https://jjpz.hafrey.dpdns.org/?url=https://mozhuazy.com/api.php/provide/vod",
+      "detail": "https://mozhuazy.com"
+    },
+    "ffzy1": {
+      "name": "🎬非凡资源",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod",
+      "detail": "https://cj.ffzyapi.com"
+    },
+    "ffzy": {
+      "name": "🎬非凡影视",
+      "api": "https://cj.ffzyapi.com/api.php/provide/vod",
+      "detail": "https://cj.ffzyapi.com"
+    },
+    "bfzy": {
+      "name": "🎬暴风资源",
+      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "detail": "https://bfzy.tv"
+    },
+    "zuid": {
+      "name": "🎬最大资源",
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "detail": "zuida.xyz"
+    },
+    "zuidazy": {
+      "name": "🎬最大点播",
+      "api": "https://zuidazy.me/api.php/provide/vod",
+      "detail": "https://zuidazy.co"
+    },
+    "yinghua": {
+      "name": "🎬樱花资源",
+      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "detail": "https://yhzy.cc"
+    },
+    "wujin": {
+      "name": "🎬无尽资源",
+      "api": "https://api.wujinapi.me/api.php/provide/vod",
+      "detail": "https://wujinzy.com"
+    },
+    "wujincom": {
+      "name": "🎬无尽资源1",
+      "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "detail": "https://wujinzy.com"
+    },
+    "xsd_sdzyapi": {
+      "name": "🎬索尼资源",
+      "api": "https://suoniapi.com/api.php/provide/vod",
+      "detail": "https://suonizy.net"
+    },
+    "kuaichezy": {
+      "name": "🎬快车资源",
+      "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
+      "detail": "https://kuaichezy.com"
+    },
+    "shandian": {
+      "name": "🎬闪电资源",
+      "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
+      "detail": "https://shandianzy.com"
+    },
+    "xinlangapi": {
+      "name": "🎬新浪资源",
+      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+      "detail": "https://xinlangapi.com"
+    },
+    "wwzy": {
+      "name": "🎬旺旺短剧",
+      "api": "https://wwzy.tv/api.php/provide/vod",
+      "detail": "https://wwzy.tv"
+    },
+    "apiwwzy": {
+      "name": "🎬旺旺资源",
+      "api": "https://api.wwzy.tv/api.php/provide/vod",
+      "detail": "https://api.wwzy.tv"
+    },
+    "hhzyapi": {
+      "name": "🎬豪华资源",
+      "api": "https://hhzyapi.com/api.php/provide/vod",
+      "detail": "https://www.haohuazy.com"
+    },
+    "subocaiji": {
+      "name": "🎬速播资源",
+      "api": "https://subocaiji.com/api.php/provide/vod",
+      "detail": "www.subozy.com"
+    },
+    "xiaomaomi": {
+      "name": "🎬小猫咪",
+      "api": "https://zy.xmm.hk/api.php/provide/vod",
+      "detail": "http://zy.xmm.hk"
+    },
+    "huyaapi": {
+      "name": "🎬虎牙资源",
+      "api": "https://www.huyaapi.com/api.php/provide/vod/at/json",
+      "detail": "https://www.huyaapi.com"
+    },
+    "jinyingzy": {
+      "name": "🎬金鹰点播",
+      "api": "https://jinyingzy.com/api.php/provide/vod",
+      "detail": "https://jinyingzy.com"
+    },
+    "jyzyapi": {
+      "name": "🎬金鹰资源",
+      "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
+      "detail": "https://jinyingzy.net"
+    },
+    "p2100": {
+      "name": "🎬飘零资源",
+      "api": "https://p2100.net/api.php/provide/vod",
+      "detail": "https://p2100.net"
+    },
+    "uku": {
+      "name": "🎬U酷资源",
+      "api": "https://jjpz.hafrey.dpdns.org/?url=https://api.ukuapi.com/api.php/provide/vod",
+      "detail": "https://api.ukuapi.com"
+    },
+    "ukuapi88": {
+      "name": "🎬U酷88",
+      "api": "https://jjpz.hafrey.dpdns.org/?url=https://api.ukuapi88.com/api.php/provide/vod",
+      "detail": "https://api.ukuapi88.com"
+    },
+    "guangsuapi": {
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
+      "name": "🎬光速资源",
+      "detail": "https://api.guangsuapi.com"
+    },
+    "hongniuzy": {
+      "name": "🎬红牛资源",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+      "detail": "https://www.hongniuzy.com"
+    },
+    "modu": {
+      "name": "🎬魔都动漫",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "detail": "https://caiji.moduapi.cc"
+    },
+    "/91md.me": {
+      "name": "🔞91麻豆",
+      "api": "https://91md.me/api.php/provide/vod",
+      "detail": "https://91md.me"
+    },
+    "lbapiby": {
+      "name": "🔞AIvin",
+      "api": "http://lbapiby.com/api.php/provide/vod",
+      "detail": "http://lbapiby.com"
+    },
+    "bwzy2": {
+      "name": "🔞百万资源",
+      "api": "https://api.bwzyz.com/api.php/provide/vod",
+      "detail": "https://api.bwzym3u8.com"
+    },
+    "souavzy": {
+      "name": "🔞souavZY",
+      "api": "https://api.souavzy.vip/api.php/provide/vod",
+      "detail": "https://api.souavzy.vip"
+    },
+    "155zy": {
+      "name": "🔞155资源",
+      "api": "https://155api.com/api.php/provide/vod",
+      "detail": "https://155zy2.com"
+    },
+    "apiyutu": {
+      "name": "🔞玉兔资源",
+      "api": "https://apiyutu.com/api.php/provide/vod",
+      "detail": "https://apiyutu.com"
+    },
+    "afhapi9": {
+      "name": "🔞番号资源",
+      "api": "http://fhapi9.com/api.php/provide/vod",
+      "detail": "http://fhapi9.com"
+    },
+    ".kxgav": {
+      "name": "🔞白嫖资源",
+      "api": "https://www.kxgav.com/api/json.php",
+      "detail": "https://www.kxgav.com"
+    },
+    "jingpinx": {
+      "name": "🔞精品资源",
+      "api": "https://www.jingpinx.com/api.php/provide/vod",
+      "detail": "https://www.jingpinx.com"
+    },
+    "apilsbzy1": {
+      "name": "🔞老色逼",
+      "api": "https://apilsbzy1.com/api.php/provide/vod",
+      "detail": "https://apilsbzy1.com"
+    },
+    "thzy": {
+      "name": "🔞桃花资源",
+      "api": "https://thzy1.me/api.php/provide/vod",
+      "detail": "https://thzy8.me"
+    },
+    "yyzy": {
+      "name": "🔞优优资源",
+      "api": "https://www.yyzywcj.com/api.php/provide/vod",
+      "detail": "https://www.yyzywcj.com"
+    },
+    "xjzy": {
+      "name": "🔞小鸡资源",
+      "api": "https://api.xiaojizy.live/provide/vod",
+      "detail": "https://xiaojizy.live"
+    },
+    ".pgxdy": {
+      "name": "🔞黄AVZY",
+      "api": "https://www.pgxdy.com/api/json.php",
+      "detail": "https://www.pgxdy.com"
+    },
+    "hsckzy": {
+      "name": "🔞黄色仓库",
+      "api": "https://hsckzy.xyz/api.php/provide/vod",
+      "detail": "hsckzy.xyz"
+    },
+    "dnzzy": {
+      "name": "🔞大奶子",
+      "api": "https://apidanaizi.com/api.php/provide/vod",
+      "detail": "https://apidanaizi.com"
+    },
+    "xxbzy": {
+      "name": "🔞细胞资源",
+      "api": "https://www.xxibaozyw.com/api.php/provide/vod",
+      "detail": "https://www.xxibaozyw.com"
+    },
+    "jkunaklmzy": {
+      "name": "🔞jkun资源",
+      "api": "https://jkunzyapi.com/api.php/provide/vod",
+      "detail": "https://jkunzyapi.com"
+    },
+    "xbzy": {
+      "name": "🔞杏吧资源",
+      "api": "https://xingba111.com/api.php/provide/vod",
+      "detail": "https://xingba111.com"
+    },
+    "api.sexnguon": {
+      "name": "🔞色南国",
+      "api": "https://api.sexnguon.com/api.php/provide/vod",
+      "detail": "https://api.sexnguon.com"
+    },
+    "lbapi9": {
+      "name": "🔞乐播资源",
+      "api": "https://lbapi9.com/api.php/provide/vod",
+      "detail": "https://lbapi9.com"
+    },
+    "msnii": {
+      "name": "🔞美少女",
+      "api": "https://www.msnii.com/api/json.php",
+      "detail": "https://www.msnii.com"
+    },
+    "aosikazy": {
+      "name": "🔞奥斯卡",
+      "api": "https://aosikazy.com/api.php/provide/vod",
+      "detail": "https://aosikazy.com"
+    },
+    "Naixxzy": {
+      "name": "🔞奶香资源",
+      "api": "https://Naixxzy.com/api.php/provide/vod",
+      "detail": "https://Naixxzy.com"
+    },
+    "slapibf": {
+      "name": "🔞森林资源",
+      "api": "https://beiyong.slapibf.com/api.php/provide/vod",
+      "detail": "https://slapibf.com"
+    },
+    "semaozy": {
+      "name": "🔞色猫资源",
+      "api": "https://caiji.semaozy.net/inc/apijson_vod.php/provide/vod",
+      "detail": "https://semaozy1.com"
+    },
+    "apilj.com": {
+      "name": "🔞辣椒资源",
+      "api": "https://apilj.com/api.php/provide/vod",
+      "detail": "https://apilj.com"
+    },
+    "shayuapi": {
+      "name": "🔞鲨鱼资源",
+      "api": "https://shayuapi.com/api.php/provide/vod",
+      "detail": "https://shayuapi.com"
+    },
+    "xzybb21": {
+      "name": "🔞幸资源",
+      "api": "https://xzybb2.com/api.php/provide/vod",
+      "detail": "https://xzytv.com"
+    },
+    "dadiapi": {
+      "name": "🔞大地资源",
+      "api": "https://dadiapi.com/feifei2",
+      "detail": "https://dadizy11.com"
+    },
+    "zuiseapi": {
+      "name": "🔞最色资源",
+      "api": "https://api.zuiseapi.com/api.php/provide/vod",
+      "detail": "https://zuisezy.com"
+    },
+    "douapi": {
+      "name": "🔞豆豆资源",
+      "api": "https://api.douapi.cc/api.php/provide/vod",
+      "detail": "https://doudouzy.com"
+    },
+    "xzybb2": {
+      "name": "🔞滴滴资源",
+      "api": "https://api.ddapi.cc/api.php/provide/vod",
+      "detail": "https://didizy.com"
+    },
+    "swzy": {
+      "name": "🔞丝袜资源",
+      "api": "https://siwazyw.tv/api.php/provide/vod/at/json",
+      "detail": "https://siwazyw.tv"
+    },
+    "iqiyizyapi.com": {
+      "name": "🎬-爱奇艺-",
+      "api": "https://iqiyizyapi.com/api.php/provide/vod",
+      "detail": "https://iqiyizyapi.com"
+    },
+    "dbzy.tv": {
+      "name": "🎬豆瓣资源",
+      "api": "https://caiji.dbzy5.com/api.php/provide/vod",
+      "detail": "https://dbzy.tv"
+    },
+    "mtzy.me": {
+      "name": "🎬茅台资源",
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+      "detail": "https://mtzy.me"
+    },
+    "wolongzyw.com": {
+      "name": "🎬卧龙资源",
+      "api": "https://wolongzyw.com/api.php/provide/vod",
+      "detail": "https://wolongzyw.com"
+    },
+    "ikunzy.com": {
+      "name": "🎬iKun资源",
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
+      "detail": "https://ikunzy.com"
+    },
+    "dyttzyapi.com": {
+      "name": "🎬电影天堂",
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "detail": "http://caiji.dyttzyapi.com"
+    },
+    "www.maoyanzy.com": {
+      "name": "🎬猫眼资源",
+      "api": "https://api.maoyanapi.top/api.php/provide/vod",
+      "detail": "https://www.maoyanzy.com"
+    },
+    "cj.lzcaiji.com": {
+      "name": "🎬量子资源",
+      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+      "detail": "https://cj.lzcaiji.com"
+    },
+    "360zy.com": {
+      "name": "🎬360 资源",
+      "api": "https://360zyzz.com/api.php/provide/vod",
+      "detail": "https://360zy.com"
+    },
+    "jszyapi.com": {
+      "name": "🎬极速资源",
+      "api": "https://jszyapi.com/api.php/provide/vod",
+      "detail": "https://jszyapi.com"
+    },
+    "www.moduzy.net": {
+      "name": "🎬魔都资源",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod",
+      "detail": "https://www.moduzy.net"
+    },
+    "ffzyapi.com": {
+      "name": "🎬非凡资源",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod",
+      "detail": "https://cj.ffzyapi.com"
+    },
+    "bfzy.tv": {
+      "name": "🎬暴风资源",
+      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "detail": "https://bfzy.tv"
+    },
+    "zuida.xyz": {
+      "name": "🎬最大资源",
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "detail": "https://zuida.xyz"
+    },
+    "wujinzy.me": {
+      "name": "🎬无尽资源",
+      "api": "https://api.wujinapi.me/api.php/provide/vod",
+      "detail": "https://wujinzy.com"
+    },
+    "xinlangapi.com": {
+      "name": "🎬新浪资源",
+      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+      "detail": "https://xinlangapi.com"
+    },
+    "api.wwzy.tv": {
+      "name": "🎬旺旺资源",
+      "api": "https://api.wwzy.tv/api.php/provide/vod",
+      "detail": "https://api.wwzy.tv"
+    },
+    "www.subozy.com": {
+      "name": "🎬速播资源",
+      "api": "https://subocaiji.com/api.php/provide/vod",
+      "detail": "https://www.subozy.com"
+    },
+    "jinyingzy.com": {
+      "name": "🎬金鹰点播",
+      "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
+      "detail": "https://jinyingzy.com"
+    },
+    "p2100.net": {
+      "name": "🎬飘零资源",
+      "api": "https://p2100.net/api.php/provide/vod",
+      "detail": "https://p2100.net"
+    },
+    "api.ukuapi88.com": {
+      "name": "🎬U酷影视",
+      "api": "https://api.ukuapi88.com/api.php/provide/vod",
+      "detail": "https://www.ukuzy.com"
+    },
+    "api.guangsuapi.com": {
+      "name": "🎬光速资源",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
+      "detail": "https://api.guangsuapi.com"
+    },
+    "www.hongniuzy.com": {
+      "name": "🎬红牛资源",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+      "detail": "https://www.hongniuzy.com"
+    },
+    "caiji.moduapi.cc": {
+      "name": "🎬魔都动漫",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "detail": "https://caiji.moduapi.cc"
+    },
+    "www.ryzyw.com": {
+      "name": "🎬如意资源",
+      "api": "https://cj.rycjapi.com/api.php/provide/vod",
+      "detail": "https://www.ryzyw.com"
+    },
+    "www.haohuazy.com": {
+      "name": "🎬豪华资源",
+      "api": "https://hhzyapi.com/api.php/provide/vod",
+      "detail": "https://www.haohuazy.com"
+    },
+    "bdzy1.com": {
+      "name": "🎬百度云zy",
+      "api": "https://pz.v88.qzz.io/?url=https://api.apibdzy.com/api.php/provide/vod",
+      "detail": "https://bdzy1.com"
+    },
+    "lovedan.net": {
+      "name": "🎬艾旦影视",
+      "api": "https://pz.v88.qzz.io/?url=https://lovedan.net/api.php/provide/vod",
+      "detail": "https://lovedan.net"
+    },
+    "lzizy.net": {
+      "_comment": "备用",
+      "name": "🎬量子影视",
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "detail": "https://lzizy.net"
+    },
+    "zuidazy.co": {
+      "_comment": "备用",
+      "name": "🎬最大点播",
+      "api": "https://zuidazy.me/api.php/provide/vod",
+      "detail": "https://zuidazy.co"
+    },
+    "wujinzy.com": {
+      "_comment": "备用",
+      "name": "🎬无尽影视",
+      "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "detail": "https://wujinzy.com"
+    },
+    "wwzy.tv": {
+      "_comment": "备用",
+      "name": "🎬旺旺短剧",
+      "api": "https://wwzy.tv/api.php/provide/vod",
+      "detail": "https://wwzy.tv"
+    },
+    "1080zyk4.com": {
+      "_comment": "无法搜索",
+      "name": "🎬优质资源",
+      "api": "https://api.yzzy-api.com/inc/apijson.php",
+      "detail": "https://1080zyk4.com"
+    },
+    "www.huyaapi.com": {
+      "_comment": "污染搜索结果",
+      "name": "🎬虎牙资源",
+      "api": "https://www.huyaapi.com/api.php/provide/vod",
+      "detail": "https://www.huyaapi.com"
+    },
+    "yayazy3.com": {
+      "_comment": "暂不支持搜索",
+      "name": "🎬鸭鸭资源",
+      "api": "https://cj.yayazy.net/api.php/provide/vod",
+      "detail": "https://yayazy3.com"
+    },
+    "suonizy.net": {
+      "_comment": "暂不支持搜索",
+      "name": "🎬索尼资源",
+      "api": "https://suoniapi.com/api.php/provide/vod",
+      "detail": "https://suonizy.net"
+    },
+    "kuaichezy.com": {
+      "_comment": "暂不支持搜索",
+      "name": "🎬快车资源",
+      "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
+      "detail": "https://kuaichezy.com"
+    },
+    "shandianzy.com": {
+      "_comment": "暂不支持搜索",
+      "name": "🎬闪电资源",
+      "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
+      "detail": "https://shandianzy.com"
+    },
+    "yhzy.cc": {
+      "_comment": " 403 Forbidden ",
+      "name": "🎬樱花资源",
+      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "detail": "https://yhzy.cc"
+    },
+    "91md.me": {
+      "name": "🔞麻豆视频",
+      "api": "https://91md.me/api.php/provide/vod",
+      "detail": "https://91md.me"
+    },
+    "155zy2.com": {
+      "name": "🔞155-资源",
+      "api": "https://155api.com/api.php/provide/vod",
+      "detail": "https://155zy2.com"
+    },
+    "apiyutu.com": {
+      "name": "🔞玉兔资源",
+      "api": "https://apiyutu.com/api.php/provide/vod",
+      "detail": "https://apiyutu.com"
+    },
+    "fhapi9.com": {
+      "name": "🔞番号资源",
+      "api": "http://fhapi9.com/api.php/provide/vod",
+      "detail": "http://fhapi9.com"
+    },
+    "apilsbzy1.com": {
+      "name": "🔞-老色逼-",
+      "api": "https://apilsbzy1.com/api.php/provide/vod",
+      "detail": "https://apilsbzy1.com"
+    },
+    "xiaojizy.live": {
+      "name": "🔞小鸡资源",
+      "api": "https://api.xiaojizy.live/provide/vod",
+      "detail": "https://xiaojizy.live"
+    },
+    "hsckzy.xyz": {
+      "name": "🔞黄色仓库",
+      "api": "https://hsckzy.xyz/api.php/provide/vod",
+      "detail": "https://hsckzy.xyz"
+    },
+    "apidanaizi.com": {
+      "name": "🔞-大奶子-",
+      "api": "https://apidanaizi.com/api.php/provide/vod",
+      "detail": "https://apidanaizi.com"
+    },
+    "jkunzyapi.com": {
+      "name": "🔞jkun资源",
+      "api": "https://jkunzyapi.com/api.php/provide/vod",
+      "detail": "https://jkunzyapi.com"
+    },
+    "lbapi9.com": {
+      "name": "🔞乐播资源",
+      "api": "https://lbapi9.com/api.php/provide/vod",
+      "detail": "https://lbapi9.com"
+    },
+    "Naixxzy.com": {
+      "name": "🔞奶香资源",
+      "api": "https://Naixxzy.com/api.php/provide/vod",
+      "detail": "https://Naixxzy.com"
+    },
+    "slapibf.com": {
+      "name": "🔞森林资源",
+      "api": "https://beiyong.slapibf.com/api.php/provide/vod",
+      "detail": "https://slapibf.com"
+    },
+    "shayuapi.com": {
+      "name": "🔞鲨鱼资源",
+      "api": "https://shayuapi.com/api.php/provide/vod",
+      "detail": "https://shayuapi.com"
+    },
+    "doudouzy.com": {
+      "_comment": " 不稳定 ",
+      "name": "🔞豆豆资源",
+      "api": "https://api.douapi.cc/api.php/provide/vod",
+      "detail": "https://doudouzy.com"
+    },
+    "didizy.com": {
+      "name": "🔞滴滴资源",
+      "api": "https://api.ddapi.cc/api.php/provide/vod",
+      "detail": "https://didizy.com"
+    },
+    "heiliaozy.cc": {
+      "name": "🔞黑料资源",
+      "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
+      "detail": "https://heiliaozy.cc"
+    },
+    "thzy8.me": {
+      "name": "🔞桃花资源",
+      "api": "https://thzy1.me/api.php/provide/vod",
+      "detail": "https://thzy8.me"
+    },
+    "www.jingpinx.com": {
+      "name": "🔞精品资源",
+      "api": "https://www.jingpinx.com/api.php/provide/vod",
+      "detail": "https://www.jingpinx.com"
+    },
+    "souavzyw.com": {
+      "name": "🔞souavZY",
+      "api": "https://api.souavzyw.net/api.php/provide/vod",
+      "detail": "https://api.souavzyw.net"
+    },
+    "www.xxibaozyw.com": {
+      "_comment": "无搜索结果",
+      "name": "🔞细胞资源",
+      "api": "https://www.xxibaozyw.com/api.php/provide/vod",
+      "detail": "https://www.xxibaozyw.com"
+    },
+    "xiangjiaozyw.com": {
+      "_comment": "无搜索结果",
+      "name": "🔞香蕉资源",
+      "api": "https://www.xiangjiaozyw.com/api.php/provide/vod",
+      "detail": "https://www.xiangjiaozyw.com"
+    },
+    "www.msnii.com": {
+      "_comment": "无法搜索",
+      "name": "🔞-美少女-",
+      "api": "https://www.msnii.com/api/json.php",
+      "detail": "https://www.msnii.com"
+    },
+    "www.pgxdy.com": {
+      "_comment": "无法搜索",
+      "name": "🔞-黄AVZY",
+      "api": "https://www.pgxdy.com/api/json.php",
+      "detail": "https://www.pgxdy.com"
+    },
+    "www.kxgav.com": {
+      "_comment": "无法搜索",
+      "name": "🔞白嫖资源",
+      "api": "https://www.kxgav.com/api/json.php",
+      "detail": "https://www.kxgav.com"
+    },
+    "xingba111.com": {
+      "_comment": "403 Forbidden",
+      "name": "🔞杏吧资源",
+      "api": "https://xingba222.com/api.php/provide/vod",
+      "detail": "https://xingba111.com"
+    },
+    "dadizy11.com": {
+      "_comment": "污染搜索结果",
+      "name": "🔞大地资源",
+      "api": "https://dadiapi.com/feifei",
+      "detail": "https://dadizy11.com"
+    },
+    "semaozy1.com": {
+      "_comment": "无法搜索",
+      "name": "🔞色猫资源",
+      "api": "https://caiji.semaozy.net/inc/apijson_vod.php/provide/vod",
+      "detail": "https://semaozy1.com"
+    },
+    "aosikazy.com": {
+      "_comment": "禁止搜索结果",
+      "name": "🔞-奥斯卡-",
+      "api": "https://aosikazy.com/api.php/provide/vod",
+      "detail": "https://aosikazy.com"
+    },
+    "lbapiby.com": {
+      "name": "🔞--AIvin-",
+      "api": "http://lbapiby.com/api.php/provide/vod",
+      "detail": "http://lbapiby.com"
+    },
+    "api.bwzym3u8.com": {
+      "name": "🔞百万资源",
+      "api": "https://api.bwzyz.com/api.php/provide/vod",
+      "detail": "https://api.bwzym3u8.com"
+    },
+    "siwazyw.tv": {
+      "_comment": "污染搜索结果",
+      "name": "🔞丝袜资源",
+      "api": "https://siwazyw.tv/api.php/provide/vod",
+      "detail": "https://siwazyw.tv"
+    }
+  },
+  "sources": [
+    "repo1/LunaTV-config.json",
+    "repo1/jin18.json",
+    "repo1/jingjian.json",
+    "repo2/LunaTV-config.json",
+    "repo2/jin18.json",
+    "repo2/jingjian.json",
+    "repo3/data/moontv_full.json",
+    "repo3/data/moontv_jin18.json",
+    "repo3/data/moontv_jingjian.json",
+    "repo3/data/tvbox_full.json",
+    "repo3/data/tvbox_jin18.json",
+    "repo3/data/tvbox_jingjian.json"
+  ],
+  "conflicts": [
+    {
+      "key": "aqyzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "caijidb",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "tyyszyapi",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "ckzy.me",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "maotaizy",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "wolong",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "ikun",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "lzi",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "dyttzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "1080y",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "myzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "lzcaiji",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "ruyi",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "zy360",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "collectwolongzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "jisu",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "mdzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "mozhuazy",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "ffzy1",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "ffzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "bfzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "zuid",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "zuidazy",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "yinghua",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "wujin",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "wujincom",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "xsd_sdzyapi",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "kuaichezy",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "shandian",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "xinlangapi",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "wwzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "apiwwzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "hhzyapi",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "subocaiji",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "xiaomaomi",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "huyaapi",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "jinyingzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "jyzyapi",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "p2100",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "uku",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "ukuapi88",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "guangsuapi",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "hongniuzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "modu",
+      "first_seen": null,
+      "conflict_from": "repo1/jin18.json"
+    },
+    {
+      "key": "aqyzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "caijidb",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "tyyszyapi",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "ckzy.me",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "maotaizy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "wolong",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "ikun",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "lzi",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "dyttzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "1080y",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "myzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "lzcaiji",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "ruyi",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "zy360",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "collectwolongzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "jisu",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "mdzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "mozhuazy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "ffzy1",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "ffzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "bfzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "zuid",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "zuidazy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "yinghua",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "wujin",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "wujincom",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "xsd_sdzyapi",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "kuaichezy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "shandian",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "xinlangapi",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "wwzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "apiwwzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "hhzyapi",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "subocaiji",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "xiaomaomi",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "huyaapi",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "jinyingzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "jyzyapi",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "p2100",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "uku",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "ukuapi88",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "guangsuapi",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "hongniuzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "modu",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "/91md.me",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "lbapiby",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "bwzy2",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "souavzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "155zy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "apiyutu",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "afhapi9",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": ".kxgav",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "jingpinx",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "apilsbzy1",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "thzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "yyzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "xjzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": ".pgxdy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "hsckzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "dnzzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "xxbzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "jkunaklmzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "xbzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "api.sexnguon",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "lbapi9",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "msnii",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "aosikazy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "Naixxzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "slapibf",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "semaozy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "apilj.com",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "shayuapi",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "xzybb21",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "dadiapi",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "zuiseapi",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "douapi",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "xzybb2",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "swzy",
+      "first_seen": null,
+      "conflict_from": "repo1/jingjian.json"
+    },
+    {
+      "key": "apilj.com",
+      "first_seen": null,
+      "conflict_from": "repo2/LunaTV-config.json"
+    },
+    {
+      "key": "ckzy.me",
+      "first_seen": null,
+      "conflict_from": "repo2/LunaTV-config.json"
+    },
+    {
+      "key": "iqiyizyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "dbzy.tv",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "mtzy.me",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "wolongzyw.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "ikunzy.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "dyttzyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "www.maoyanzy.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "cj.lzcaiji.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "360zy.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "jszyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "www.moduzy.net",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "ffzyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "bfzy.tv",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "zuida.xyz",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "wujinzy.me",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "xinlangapi.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "api.wwzy.tv",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "www.subozy.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "jinyingzy.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "p2100.net",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "api.ukuapi88.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "api.guangsuapi.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "www.hongniuzy.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "caiji.moduapi.cc",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "www.ryzyw.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "www.haohuazy.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "bdzy1.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "lovedan.net",
+      "first_seen": null,
+      "conflict_from": "repo2/jin18.json"
+    },
+    {
+      "key": "iqiyizyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "dbzy.tv",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "mtzy.me",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "wolongzyw.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "ikunzy.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "dyttzyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "www.maoyanzy.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "cj.lzcaiji.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "360zy.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "jszyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "www.moduzy.net",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "ffzyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "bfzy.tv",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "zuida.xyz",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "wujinzy.me",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "xinlangapi.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "api.wwzy.tv",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "www.subozy.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "jinyingzy.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "p2100.net",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "api.ukuapi88.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "api.guangsuapi.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "www.hongniuzy.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "caiji.moduapi.cc",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "www.ryzyw.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "www.haohuazy.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "bdzy1.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "lovedan.net",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "91md.me",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "155zy2.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "apiyutu.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "fhapi9.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "apilsbzy1.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "xiaojizy.live",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "hsckzy.xyz",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "apidanaizi.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "jkunzyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "lbapi9.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "Naixxzy.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "slapibf.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "apilj.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "shayuapi.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "didizy.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "heiliaozy.cc",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "thzy8.me",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "www.jingpinx.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "souavzyw.com",
+      "first_seen": null,
+      "conflict_from": "repo2/jingjian.json"
+    },
+    {
+      "key": "iqiyizyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "dbzy.tv",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "mtzy.me",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "wolongzyw.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "ikunzy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "dyttzyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "www.maoyanzy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "cj.lzcaiji.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "360zy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "jszyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "www.moduzy.net",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "ffzyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "bfzy.tv",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "zuida.xyz",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "wujinzy.me",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "xinlangapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "api.wwzy.tv",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "www.subozy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "jinyingzy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "p2100.net",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "api.ukuapi88.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "api.guangsuapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "www.hongniuzy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "caiji.moduapi.cc",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "www.ryzyw.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "www.haohuazy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "bdzy1.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "lovedan.net",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "lzizy.net",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "zuidazy.co",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "wujinzy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "wwzy.tv",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "1080zyk4.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "www.huyaapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "yayazy3.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "suonizy.net",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "kuaichezy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "shandianzy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "yhzy.cc",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "91md.me",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "155zy2.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "apiyutu.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "fhapi9.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "apilsbzy1.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "xiaojizy.live",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "hsckzy.xyz",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "apidanaizi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "jkunzyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "lbapi9.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "Naixxzy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "slapibf.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "apilj.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "shayuapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "doudouzy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "didizy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "heiliaozy.cc",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "thzy8.me",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "www.jingpinx.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "ckzy.me",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "souavzyw.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "www.xxibaozyw.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "xiangjiaozyw.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "www.msnii.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "www.pgxdy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "www.kxgav.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "xingba111.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "dadizy11.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "semaozy1.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "aosikazy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_full.json"
+    },
+    {
+      "key": "iqiyizyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "mtzy.me",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "wolongzyw.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "ikunzy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "dyttzyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "www.maoyanzy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "cj.lzcaiji.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "360zy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "jszyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "www.moduzy.net",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "ffzyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "bfzy.tv",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "zuida.xyz",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "wujinzy.me",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "xinlangapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "api.wwzy.tv",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "www.subozy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "jinyingzy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "p2100.net",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "api.ukuapi88.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "api.guangsuapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "www.hongniuzy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "caiji.moduapi.cc",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "www.ryzyw.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "www.haohuazy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "bdzy1.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "lovedan.net",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jin18.json"
+    },
+    {
+      "key": "iqiyizyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "mtzy.me",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "wolongzyw.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "ikunzy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "dyttzyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "www.maoyanzy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "cj.lzcaiji.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "360zy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "jszyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "www.moduzy.net",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "ffzyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "bfzy.tv",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "zuida.xyz",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "wujinzy.me",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "xinlangapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "api.wwzy.tv",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "www.subozy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "jinyingzy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "p2100.net",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "api.ukuapi88.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "api.guangsuapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "www.hongniuzy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "caiji.moduapi.cc",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "www.ryzyw.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "www.haohuazy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "bdzy1.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "lovedan.net",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "91md.me",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "lbapiby.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "155zy2.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "apiyutu.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "fhapi9.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "apilsbzy1.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "xiaojizy.live",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "hsckzy.xyz",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "apidanaizi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "jkunzyapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "lbapi9.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "Naixxzy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "slapibf.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "apilj.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "shayuapi.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "didizy.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "heiliaozy.cc",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "api.bwzym3u8.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "thzy8.me",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "www.jingpinx.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    },
+    {
+      "key": "souavzyw.com",
+      "first_seen": null,
+      "conflict_from": "repo3/data/moontv_jingjian.json"
+    }
+  ]
+}
