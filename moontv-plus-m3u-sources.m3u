@@ -1,63 +1,62 @@
-#EXTM3U x-tvg-url="https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/refs/heads/master/output/epg/epg.gz"
-#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="🕘️更新时间",2026-08-27 14:06:22
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
-#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="📺央视频道",CCTV-1
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
-#EXTINF:-1 tvg-id="source4" tvg-name="IPTV 默认源" group-title="TVAPP",IPTV 默认源
-https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
-#EXTINF:-1 tvg-id="source5" tvg-name="IPTV IPv4" group-title="TVAPP",IPTV IPv4
-https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u
-#EXTINF:-1 tvg-id="source6" tvg-name="IPTV IPv6" group-title="TVAPP",IPTV IPv6
-https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u
-#EXTINF:-1 tvg-id="source7" tvg-name="myIPTV IPv4" group-title="TVAPP",myIPTV IPv4
-https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u
-#EXTINF:-1 tvg-id="source8" tvg-name="myIPTV IPv6" group-title="TVAPP",myIPTV IPv6
-https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u
-#EXTINF:-1 tvg-id="source9" tvg-name="直播电视IPV4 (M3U)" group-title="TVAPP",直播电视IPV4 (M3U)
-https://live.zbds.top/tv/iptv4.m3u
-#EXTINF:-1 tvg-id="source10" tvg-name="BurningC4 源" group-title="TVAPP",BurningC4 源
-https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u
-#EXTINF:-1 tvg-id="source11" tvg-name="茶客源" group-title="TVAPP",茶客源
-https://raw.githubusercontent.com/vamoschuck/TV/main/M3U
-#EXTINF:-1 tvg-id="source12" tvg-name="直播电视IPV6 (M3U)" group-title="TVAPP",直播电视IPV6 (M3U)
-https://live.zbds.top/tv/iptv6.m3u
-#EXTINF:-1 tvg-id="source13" tvg-name="范明明直播源 (IPv6)" group-title="TVAPP",范明明直播源 (IPv6)
-https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u
-#EXTINF:-1 tvg-id="source14" tvg-name="范明明直播源 (国内镜像)" group-title="TVAPP",范明明直播源 (国内镜像)
-https://live.fanmingming.cn/tv/m3u/ipv6.m3u
-#EXTINF:-1 tvg-id="source15" tvg-name="YueChan 直播源" group-title="TVAPP",YueChan 直播源
-https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u
-#EXTINF:-1 tvg-id="source16" tvg-name="Kimentanm 源 (含IPv6)" group-title="TVAPP",Kimentanm 源 (含IPv6)
-https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
-#EXTINF:-1 tvg-id="source17" tvg-name="BigBigGrandG 源" group-title="TVAPP",BigBigGrandG 源
+#EXTM3U
+# TVAPP / MoonTVPlus 合併 M3U / M3U8 直播清單（已去重，共 28 個）
+# 生成日期: 2026-12-08
+
+#EXTINF:-1 tvg-id="m3u_1" tvg-name="Source 1 - freetv.us.ci" group-title="MoonTVPlus",Source 1 - freetv.us.ci
+https://freetv.us.ci/live.m3u
+#EXTINF:-1 tvg-id="m3u_2" tvg-name="BigBigGrandG 源" group-title="MoonTVPlus",BigBigGrandG 源
 https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u
-#EXTINF:-1 tvg-id="source18" tvg-name="YanG 集合源" group-title="TVAPP",YanG 集合源
-https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u
-#EXTINF:-1 tvg-id="source19" tvg-name="JackTV 直播" group-title="TVAPP",JackTV 直播
-https://php.946985.filegear-sg.me/jackTV.m3u
-#EXTINF:-1 tvg-id="source20" tvg-name="海外 TV 直播 (iptv-org)" group-title="TVAPP",海外 TV 直播 (iptv-org)
-https://iptv-org.github.io/iptv/index.m3u
-#EXTINF:-1 tvg-id="source21" tvg-name="中国大陆频道" group-title="TVAPP",中国大陆频道
-https://epg.pw/test_channels.m3u
-#EXTINF:-1 tvg-id="source22" tvg-name="中国香港频道" group-title="TVAPP",中国香港频道
-https://epg.pw/test_channels_hong_kong.m3u
-#EXTINF:-1 tvg-id="source23" tvg-name="中国澳门频道" group-title="TVAPP",中国澳门频道
-https://epg.pw/test_channels_macau.m3u
-#EXTINF:-1 tvg-id="source24" tvg-name="中国台湾频道" group-title="TVAPP",中国台湾频道
-https://epg.pw/test_channels_taiwan.m3u
-#EXTINF:-1 tvg-id="source25" tvg-name="中国台湾频道 (iptv-org)" group-title="TVAPP",中国台湾频道 (iptv-org)
-https://iptv-org.github.io/iptv/countries/tw.m3u
-#EXTINF:-1 tvg-id="source26" tvg-name="新加坡频道" group-title="TVAPP",新加坡频道
-https://epg.pw/test_channels_singapore.m3u
-#EXTINF:-1 tvg-id="source27" tvg-name="马来西亚频道" group-title="TVAPP",马来西亚频道
-https://epg.pw/test_channels_malaysia.m3u
-#EXTINF:-1 tvg-id="source28" tvg-name="世界各地免费电视频道" group-title="TVAPP",世界各地免费电视频道
-https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
-#EXTINF:-1 tvg-id="source29" tvg-name="虎牙一起看" group-title="TVAPP",虎牙一起看
-https://sub.ottiptv.cc/huyayqk.m3u
-#EXTINF:-1 tvg-id="source30" tvg-name="斗鱼一起看" group-title="TVAPP",斗鱼一起看
-https://sub.ottiptv.cc/douyuyqk.m3u
-#EXTINF:-1 tvg-id="source31" tvg-name="YY 轮播" group-title="TVAPP",YY 轮播
-https://sub.ottiptv.cc/yylunbo.m3u
-#EXTINF:-1 tvg-id="source32" tvg-name="哔哩哔哩直播" group-title="TVAPP",哔哩哔哩直播
+#EXTINF:-1 tvg-id="m3u_3" tvg-name="哔哩哔哩直播" group-title="MoonTVPlus",哔哩哔哩直播
 https://sub.ottiptv.cc/bililive.m3u
+#EXTINF:-1 tvg-id="m3u_4" tvg-name="YanG 集合源" group-title="MoonTVPlus",YanG 集合源
+https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u
+#EXTINF:-1 tvg-id="m3u_5" tvg-name="直播电视IPV4 (M3U)" group-title="MoonTVPlus",直播电视IPV4 (M3U)
+https://live.zbds.top/tv/iptv4.m3u
+#EXTINF:-1 tvg-id="m3u_6" tvg-name="myIPTV IPv4" group-title="MoonTVPlus",myIPTV IPv4
+https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u
+#EXTINF:-1 tvg-id="m3u_7" tvg-name="世界各地免费电视频道" group-title="MoonTVPlus",世界各地免费电视频道
+https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
+#EXTINF:-1 tvg-id="m3u_8" tvg-name="Kimentanm 源 (含IPv6)" group-title="MoonTVPlus",Kimentanm 源 (含IPv6)
+https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
+#EXTINF:-1 tvg-id="m3u_9" tvg-name="中国香港频道" group-title="MoonTVPlus",中国香港频道
+https://epg.pw/test_channels_hong_kong.m3u
+#EXTINF:-1 tvg-id="m3u_10" tvg-name="斗鱼一起看" group-title="MoonTVPlus",斗鱼一起看
+https://sub.ottiptv.cc/douyuyqk.m3u
+#EXTINF:-1 tvg-id="m3u_11" tvg-name="中国台湾频道 (iptv-org)" group-title="MoonTVPlus",中国台湾频道 (iptv-org)
+https://iptv-org.github.io/iptv/countries/tw.m3u
+#EXTINF:-1 tvg-id="m3u_12" tvg-name="BurningC4 源" group-title="MoonTVPlus",BurningC4 源
+https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u
+#EXTINF:-1 tvg-id="m3u_13" tvg-name="IPTV IPv6" group-title="MoonTVPlus",IPTV IPv6
+https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u
+#EXTINF:-1 tvg-id="m3u_14" tvg-name="YueChan 直播源" group-title="MoonTVPlus",YueChan 直播源
+https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u
+#EXTINF:-1 tvg-id="m3u_15" tvg-name="IPTV 默认源" group-title="MoonTVPlus",IPTV 默认源
+https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
+#EXTINF:-1 tvg-id="m3u_16" tvg-name="中国台湾频道" group-title="MoonTVPlus",中国台湾频道
+https://epg.pw/test_channels_taiwan.m3u
+#EXTINF:-1 tvg-id="m3u_17" tvg-name="虎牙一起看" group-title="MoonTVPlus",虎牙一起看
+https://sub.ottiptv.cc/huyayqk.m3u
+#EXTINF:-1 tvg-id="m3u_18" tvg-name="范明明直播源 (IPv6)" group-title="MoonTVPlus",范明明直播源 (IPv6)
+https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u
+#EXTINF:-1 tvg-id="m3u_19" tvg-name="范明明直播源 (国内镜像)" group-title="MoonTVPlus",范明明直播源 (国内镜像)
+https://live.fanmingming.cn/tv/m3u/ipv6.m3u
+#EXTINF:-1 tvg-id="m3u_20" tvg-name="JackTV 直播" group-title="MoonTVPlus",JackTV 直播
+https://php.946985.filegear-sg.me/jackTV.m3u
+#EXTINF:-1 tvg-id="m3u_21" tvg-name="IPTV IPv4" group-title="MoonTVPlus",IPTV IPv4
+https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u
+#EXTINF:-1 tvg-id="m3u_22" tvg-name="海外 TV 直播 (iptv-org)" group-title="MoonTVPlus",海外 TV 直播 (iptv-org)
+https://iptv-org.github.io/iptv/index.m3u
+#EXTINF:-1 tvg-id="m3u_23" tvg-name="中国大陆频道" group-title="MoonTVPlus",中国大陆频道
+https://epg.pw/test_channels.m3u
+#EXTINF:-1 tvg-id="m3u_24" tvg-name="新加坡频道" group-title="MoonTVPlus",新加坡频道
+https://epg.pw/test_channels_singapore.m3u
+#EXTINF:-1 tvg-id="m3u_25" tvg-name="直播电视IPV6 (M3U)" group-title="MoonTVPlus",直播电视IPV6 (M3U)
+https://live.zbds.top/tv/iptv6.m3u
+#EXTINF:-1 tvg-id="m3u_26" tvg-name="myIPTV IPv6" group-title="MoonTVPlus",myIPTV IPv6
+https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u
+#EXTINF:-1 tvg-id="m3u_27" tvg-name="中国澳门频道" group-title="MoonTVPlus",中国澳门频道
+https://epg.pw/test_channels_macau.m3u
+#EXTINF:-1 tvg-id="m3u_28" tvg-name="马来西亚频道" group-title="MoonTVPlus",马来西亚频道
+https://epg.pw/test_channels_malaysia.m3u
+#EXTINF:-1 tvg-id="m3u_29" tvg-name="YY 轮播" group-title="MoonTVPlus",YY 轮播
+https://sub.ottiptv.cc/yylunbo.m3u
