@@ -1,10 +1,4 @@
-#EXTM3U
-# TVAPP / MoonTVPlus 直播源合併檔案
-# 共 32 個來源
-# 來源: https://github.com/ipaxnm/TVAPP (tvapp-all.json)
-# 生成日期: 2026-12-08
-
-#EXTINF:-1 tvg-id="source4" tvg-name="IPTV 默认源" group-title="TVAPP",IPTV 默认源
+#EXTM3U:-1 tvg-id="source4" tvg-name="IPTV 默认源" group-title="TVAPP",IPTV 默认源
 https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
 #EXTINF:-1 tvg-id="source5" tvg-name="IPTV IPv4" group-title="TVAPP",IPTV IPv4
 https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u
