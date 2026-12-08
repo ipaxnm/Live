@@ -1,0 +1,70 @@
+#EXTM3U
+# TVAPP / MoonTVPlus 直播源合併檔案
+# 共 32 個來源
+# 來源: https://github.com/ipaxnm/TVAPP (tvapp-all.json)
+# 生成日期: 2026-12-08
+
+#EXTINF:-1 tvg-id="source1" tvg-name="游魂直播源" group-title="TVAPP",游魂直播源
+https://www.iyouhun.com/tv/zb
+#EXTINF:-1 tvg-id="source2" tvg-name="直播电视IPV4" group-title="TVAPP",直播电视IPV4
+https://live.zbds.top/tv/iptv4.txt
+#EXTINF:-1 tvg-id="source3" tvg-name="咪咕IPTV" group-title="TVAPP",咪咕IPTV
+https://develop202.github.io/migu_video/interface.txt
+#EXTINF:-1 tvg-id="source4" tvg-name="IPTV 默认源" group-title="TVAPP",IPTV 默认源
+https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
+#EXTINF:-1 tvg-id="source5" tvg-name="IPTV IPv4" group-title="TVAPP",IPTV IPv4
+https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u
+#EXTINF:-1 tvg-id="source6" tvg-name="IPTV IPv6" group-title="TVAPP",IPTV IPv6
+https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u
+#EXTINF:-1 tvg-id="source7" tvg-name="myIPTV IPv4" group-title="TVAPP",myIPTV IPv4
+https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u
+#EXTINF:-1 tvg-id="source8" tvg-name="myIPTV IPv6" group-title="TVAPP",myIPTV IPv6
+https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u
+#EXTINF:-1 tvg-id="source9" tvg-name="直播电视IPV4 (M3U)" group-title="TVAPP",直播电视IPV4 (M3U)
+https://live.zbds.top/tv/iptv4.m3u
+#EXTINF:-1 tvg-id="source10" tvg-name="BurningC4 源" group-title="TVAPP",BurningC4 源
+https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u
+#EXTINF:-1 tvg-id="source11" tvg-name="茶客源" group-title="TVAPP",茶客源
+https://raw.githubusercontent.com/vamoschuck/TV/main/M3U
+#EXTINF:-1 tvg-id="source12" tvg-name="直播电视IPV6 (M3U)" group-title="TVAPP",直播电视IPV6 (M3U)
+https://live.zbds.top/tv/iptv6.m3u
+#EXTINF:-1 tvg-id="source13" tvg-name="范明明直播源 (IPv6)" group-title="TVAPP",范明明直播源 (IPv6)
+https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u
+#EXTINF:-1 tvg-id="source14" tvg-name="范明明直播源 (国内镜像)" group-title="TVAPP",范明明直播源 (国内镜像)
+https://live.fanmingming.cn/tv/m3u/ipv6.m3u
+#EXTINF:-1 tvg-id="source15" tvg-name="YueChan 直播源" group-title="TVAPP",YueChan 直播源
+https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u
+#EXTINF:-1 tvg-id="source16" tvg-name="Kimentanm 源 (含IPv6)" group-title="TVAPP",Kimentanm 源 (含IPv6)
+https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
+#EXTINF:-1 tvg-id="source17" tvg-name="BigBigGrandG 源" group-title="TVAPP",BigBigGrandG 源
+https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u
+#EXTINF:-1 tvg-id="source18" tvg-name="YanG 集合源" group-title="TVAPP",YanG 集合源
+https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u
+#EXTINF:-1 tvg-id="source19" tvg-name="JackTV 直播" group-title="TVAPP",JackTV 直播
+https://php.946985.filegear-sg.me/jackTV.m3u
+#EXTINF:-1 tvg-id="source20" tvg-name="海外 TV 直播 (iptv-org)" group-title="TVAPP",海外 TV 直播 (iptv-org)
+https://iptv-org.github.io/iptv/index.m3u
+#EXTINF:-1 tvg-id="source21" tvg-name="中国大陆频道" group-title="TVAPP",中国大陆频道
+https://epg.pw/test_channels.m3u
+#EXTINF:-1 tvg-id="source22" tvg-name="中国香港频道" group-title="TVAPP",中国香港频道
+https://epg.pw/test_channels_hong_kong.m3u
+#EXTINF:-1 tvg-id="source23" tvg-name="中国澳门频道" group-title="TVAPP",中国澳门频道
+https://epg.pw/test_channels_macau.m3u
+#EXTINF:-1 tvg-id="source24" tvg-name="中国台湾频道" group-title="TVAPP",中国台湾频道
+https://epg.pw/test_channels_taiwan.m3u
+#EXTINF:-1 tvg-id="source25" tvg-name="中国台湾频道 (iptv-org)" group-title="TVAPP",中国台湾频道 (iptv-org)
+https://iptv-org.github.io/iptv/countries/tw.m3u
+#EXTINF:-1 tvg-id="source26" tvg-name="新加坡频道" group-title="TVAPP",新加坡频道
+https://epg.pw/test_channels_singapore.m3u
+#EXTINF:-1 tvg-id="source27" tvg-name="马来西亚频道" group-title="TVAPP",马来西亚频道
+https://epg.pw/test_channels_malaysia.m3u
+#EXTINF:-1 tvg-id="source28" tvg-name="世界各地免费电视频道" group-title="TVAPP",世界各地免费电视频道
+https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
+#EXTINF:-1 tvg-id="source29" tvg-name="虎牙一起看" group-title="TVAPP",虎牙一起看
+https://sub.ottiptv.cc/huyayqk.m3u
+#EXTINF:-1 tvg-id="source30" tvg-name="斗鱼一起看" group-title="TVAPP",斗鱼一起看
+https://sub.ottiptv.cc/douyuyqk.m3u
+#EXTINF:-1 tvg-id="source31" tvg-name="YY 轮播" group-title="TVAPP",YY 轮播
+https://sub.ottiptv.cc/yylunbo.m3u
+#EXTINF:-1 tvg-id="source32" tvg-name="哔哩哔哩直播" group-title="TVAPP",哔哩哔哩直播
+https://sub.ottiptv.cc/bililive.m3u
