@@ -4,12 +4,6 @@
 # 來源: https://github.com/ipaxnm/TVAPP (tvapp-all.json)
 # 生成日期: 2026-12-08
 
-#EXTINF:-1 tvg-id="source1" tvg-name="游魂直播源" group-title="TVAPP",游魂直播源
-https://www.iyouhun.com/tv/zb
-#EXTINF:-1 tvg-id="source2" tvg-name="直播电视IPV4" group-title="TVAPP",直播电视IPV4
-https://live.zbds.top/tv/iptv4.txt
-#EXTINF:-1 tvg-id="source3" tvg-name="咪咕IPTV" group-title="TVAPP",咪咕IPTV
-https://develop202.github.io/migu_video/interface.txt
 #EXTINF:-1 tvg-id="source4" tvg-name="IPTV 默认源" group-title="TVAPP",IPTV 默认源
 https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
 #EXTINF:-1 tvg-id="source5" tvg-name="IPTV IPv4" group-title="TVAPP",IPTV IPv4
